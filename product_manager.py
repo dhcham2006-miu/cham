@@ -153,7 +153,9 @@ def delete_product(products):
         ids = [p['id'] for p in products]
         print(", ".join(ids))
 
-    return productsdef search_product_by_name(products):
+    return products
+
+def search_product_by_name(products):
     """
     Tìm kiếm sản phẩm theo từ khóa (gần đúng, không phân biệt hoa thường).
     """
